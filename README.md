@@ -23,7 +23,6 @@ Bot chỉ trả lời dựa trên tài liệu. Nếu không có thông tin, bot 
 ## Yêu cầu
 
 - Python 3.10 trở lên
-- [Ollama](https://ollama.com/download) đã cài và đang chạy (mặc định `http://127.0.0.1:11434`)
 
 ## Cài đặt
 
